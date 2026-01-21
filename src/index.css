@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #1a1a2e;
+  background-image: 
+    radial-gradient(circle at 50% 50%, #252538 0%, #1a1a2e 100%),
+    repeating-linear-gradient(45deg, #1f1f33 0, #1f1f33 1px, transparent 0, transparent 50%);
+  background-size: 100% 100%, 20px 20px;
+  color: #e0e0e0;
+}
